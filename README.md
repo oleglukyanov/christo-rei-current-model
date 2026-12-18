@@ -1,7 +1,9 @@
 # Garajau current model: interactive viewer
 
 Interactive map of a modelled tidal current around the Cristo Rei headland (Garajau, Madeira), with fastest swim routes
-for different stream strengths, swimmer speeds and distances from the rock.
+for different stream strengths, swimmer speeds and distances from the rock. The map shows streamlines and either the
+current speed or the sea-surface height (the pressure field), and a short section explains why the water is fast near
+the headland but slack right against the rock.
 
 **Model result only. It is not validated against measured currents at Garajau, it has no waves or wind, and the seabed
 near the rock is assumed. It is not safety advice.**
